@@ -7,6 +7,12 @@ const lunchMeals = [
         isWeekendOnly: true
     },
     {
+        name: "Bowl z łososiem i awokado"
+    },
+       {
+        name: "Ramen"
+    },
+     {
         name: "Bruschetta z grillową brzoskwinią i serem camembert"
     },
     {
